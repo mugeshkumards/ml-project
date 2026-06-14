@@ -1,0 +1,11 @@
+mlruns/
+models/
+data/
+monitoring/logs/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
